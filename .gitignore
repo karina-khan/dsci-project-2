@@ -1,0 +1,9 @@
+data/*
+!data/README.md
+*.pt
+*.bin
+*.safetensors
+.env
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
