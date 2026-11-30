@@ -1,4 +1,4 @@
-# StereoQueerEval: Stereotype Detection
+# TBD: StereoQueerEval: Stereotype Detection
 
 Group project for SemEval 2027 Task 8, Subtask A. We classify whether YouTube comments contain a stereotype about the LGBTQIA+ community.
 
